@@ -126,7 +126,7 @@
 
     <div class="course-card">
       <div class="course-icon"><i class="fab fa-python"></i></div>
-      <div class="course-title">Python Full Stack Development</div>
+      <div class="course-title">Python Full Stack Development comming soon </div>
       <div class="course-desc">
         Learn Python, Django, REST APIs, React, and advanced deployment strategies for real-world projects.
       </div>
